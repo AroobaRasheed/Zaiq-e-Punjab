@@ -1,0 +1,8 @@
+# Dependency and Build Directories (CRITICAL)
+/node_modules
+/dist
+/.parcel-cache
+
+# Environment and Secret Files
+.env
+.env.local
